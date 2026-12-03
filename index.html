@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portofolio pribadi Narendra Ilham — Student, UI/UX Designer, dan Web Developer.">
+  <meta name="theme-color" content="#080812">
+  <title>Narendra Ilham — Creative Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="loader" id="loader" aria-label="Loading website">
+    <div class="loader-mark">N<span>.</span></div><div class="loader-line"><i></i></div>
+  </div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home">N<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false"><span></span><span></span></button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home" class="active">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
+        <a href="#certificates">Certificates</a><a href="#achievements">Achievements</a>
+        <a href="#projects">Projects</a><a href="#career">Career Vision</a><a href="#contact">Contact</a>
+      </div>
+      <div class="nav-tools">
+        <div class="language-switcher">
+          <button class="language-toggle" id="languageToggle" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Choose language">🇮🇩 <span id="currentLanguage">ID</span> <span class="language-chevron">⌄</span></button>
+          <div class="language-menu" id="languageMenu" role="menu">
+            <button type="button" data-lang="id" role="menuitem">🇮🇩 <span>Indonesia</span><b>ID</b></button>
+            <button type="button" data-lang="en" role="menuitem">🇺🇸 <span>English (USA)</span><b>EN</b></button>
+            <button type="button" data-lang="ja" role="menuitem">🇯🇵 <span>日本語</span><b>JP</b></button>
+            <button type="button" data-lang="ko" role="menuitem">🇰🇷 <span>한국어</span><b>KR</b></button>
+          </div>
+        </div>
+        <a class="nav-cta" href="#contact" data-i18n="navCta">Let's Talk <span>↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-grid"></div><div class="orb orb-one"></div><div class="orb orb-two"></div>
+      <div class="container hero-layout">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="status-dot"></span> AVAILABLE FOR NEW OPPORTUNITIES</p>
+          <h1>Hello, I'm<br><span class="gradient-text">Narendra Ilham.</span></h1>
+          <h2 class="hero-role">I'm a <span id="typingText"></span><span class="typing-caret">|</span></h2>
+          <p class="hero-description">Saya senang menggabungkan teknologi dan kreativitas untuk membangun pengalaman digital yang fungsional, menarik, dan mudah digunakan.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Explore My Work <span>↗</span></a>
+            <a class="button button-outline" href="assets/cv/cv-narendra-ilham.pdf" download data-i18n="downloadCv">Download CV <span>↓</span></a>
+            <a class="button button-vision" href="#career" data-i18n="careerButton">My Career Vision <span>✦</span></a>
+          </div>
+          <div class="hero-social">
+            <span>FIND ME ON</span>
+            <a href="https://www.linkedin.com/in/your-username/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+            <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer" aria-label="GitHub">gh</a>
+            <a href="https://www.instagram.com/your-username/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">ig</a>
+          </div>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="portrait-frame">
+            <div class="portrait-ring"></div>
+            <img src="assets/profile.jpg" alt="Foto profil Narendra Ilham" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+            <div class="portrait-placeholder"><span>NI</span><small>MY PHOTO</small></div>
+            <div class="portrait-tag tag-top">CREATIVE<br>THINKER ✦</div>
+            <div class="portrait-tag tag-bottom"><span class="status-dot"></span> BUILDING THE FUTURE</div>
+          </div>
+          <div class="floating-chip chip-code"><span>⌘</span> Creative Code</div>
+          <div class="floating-chip chip-design"><span>✳</span> Pixel Perfect UI</div>
+        </div>
+      </div>
+      <a class="scroll-indicator" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="section section-pad" id="about">
+      <div class="container about-grid">
+        <div class="section-heading reveal"><p class="eyebrow">01 / ABOUT ME</p><h2>Curious mind.<br><span class="gradient-text">Creative soul.</span></h2></div>
+        <div class="about-content reveal">
+          <p class="about-lead">Halo! Saya Narendra Ilham, seorang pelajar yang tertarik pada dunia teknologi, desain antarmuka, dan pengembangan web.</p>
+          <p>Saya menikmati proses mengubah ide menjadi produk digital. Mulai dari menyusun tampilan di Figma, memikirkan pengalaman pengguna, hingga membangun website menggunakan HTML, CSS, dan JavaScript. Saya terus belajar, bereksperimen, dan mengembangkan kemampuan melalui berbagai proyek.</p>
+          <div class="about-facts">
+            <div><strong>01+</strong><span>Years of Learning</span></div>
+            <div><strong>04+</strong><span>Personal Projects</span></div>
+            <div><strong>∞</strong><span>Curiosity</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-pad" id="skills">
+      <div class="container">
+        <div class="section-heading center reveal"><p class="eyebrow">02 / WHAT I DO</p><h2>My <span class="gradient-text">Skills.</span></h2><p>Tools and technologies I use to bring ideas to life.</p></div>
+        <div class="skills-grid">
+          <article class="skill-card reveal"><div class="skill-icon">〈/〉</div><h3>HTML</h3><p>Semantic structure</p><div class="skill-track"><i data-level="85"></i></div><span class="skill-level">72%</span></article>
+          <article class="skill-card reveal"><div class="skill-icon">✳</div><h3>CSS</h3><p>Responsive styling</p><div class="skill-track"><i data-level="80"></i></div><span class="skill-level">58%</span></article>
+          <article class="skill-card reveal"><div class="skill-icon">JS</div><h3>JavaScript</h3><p>Interactive websites</p><div class="skill-track"><i data-level="65"></i></div><span class="skill-level">65%</span></article>
+          <article class="skill-card reveal"><div class="skill-icon">♨</div><h3>Java</h3><p>Programming basics</p><div class="skill-track"><i data-level="60"></i></div><span class="skill-level">60%</span></article>
+                    <article class="skill-card reveal"><div class="skill-icon">⌘</div><h3>Web Development</h3><p>Frontend development</p><div class="skill-track"><i data-level="70"></i></div><span class="skill-level">70%</span></article>
+        </div>
+        <p class="note">* Persentase di atas adalah contoh awal. Silakan sesuaikan dengan kemampuanmu.</p>
+      </div>
+    </section>
+
+    <section class="section section-pad" id="certificates">
+      <div class="container">
+        <div class="section-heading reveal"><p class="eyebrow">03 / LEARNING JOURNEY</p><h2>My <span class="gradient-text">Certificates.</span></h2><p>Sertifikat dan bukti pembelajaran yang telah saya selesaikan.</p></div>
+        <div class="certificate-grid">
+          <article class="certificate-card reveal"><button class="certificate-image" data-lightbox="https://api2.sololearn.com/v2/certificates/CC-5HZKL8HD/image/png?t=639317778818890530" aria-label="Lihat sertifikat 1"><img src="https://api2.sololearn.com/v2/certificates/CC-5HZKL8HD/image/png?t=639317778818890530" alt="Sertifikat 1" onerror="this.parentElement.classList.add('empty-image');this.style.display='none'"><span class="image-placeholder">CERTIFICATE 01<br><small>Ganti dengan gambar sertifikat</small></span><b>↗</b></button><div class="card-info"><span class="card-kicker">CERTIFICATE</span><h3>Sololearn</h3><p>Sololearn · Dec 2026</p></div></article>
+          </div>
+      </div>
+    </section>
+
+    <section class="section section-pad" id="achievements">
+      <div class="container">
+        <div class="section-heading center reveal"><p class="eyebrow">04 / MILESTONES</p><h2>My <span class="gradient-text">Achievements.</span></h2><p>Setiap langkah kecil adalah bagian dari perjalanan.</p></div>
+        <div class="timeline">
+          <article class="timeline-item reveal"><span class="timeline-icon">✦</span><div><span class="timeline-date">2026 · LEARNING</span><h3>UI/UX Design Learning Journey</h3><p>Mempelajari dasar desain antarmuka, wireframing, prototyping, dan prinsip pengalaman pengguna.</p></div></article>
+          <article class="timeline-item reveal"><span class="timeline-icon">⌘</span><div><span class="timeline-date">2026 · PROJECT</span><h3>Personal Portfolio Website</h3><p>Membangun website portofolio sebagai tempat menampilkan identitas, skill, dan proyek.</p></div></article>
+          <article class="timeline-item reveal"><span class="timeline-icon">↗</span><div><span class="timeline-date">2026 · PROJECT</span><h3>Membuat Apk Bermanfaat</h3><p>Membuat suatu aplikasi seperti gojek untuk mengurangi pengangguran, namun belum sampai di deploy.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-pad" id="projects">
+      <div class="container">
+        <div class="section-heading reveal"><p class="eyebrow">05 / SELECTED WORKS</p><h2>My <span class="gradient-text">Projects.</span></h2><p>Beberapa eksplorasi dan karya yang pernah saya buat.</p></div>
+        <div class="filter-row reveal" role="group" aria-label="Filter proyek"><button class="filter-btn active" data-filter="all">All</button><button class="filter-btn" data-filter="web">Web</button><button class="filter-btn" data-filter="design">UI/UX</button><button class="filter-btn" data-filter="java">Java</button></div>
+        <div class="projects-grid">
+          <article class="project-card reveal" data-category="web"><div class="project-thumb thumb-purple"><span>01</span><div class="mock-window"><i></i><i></i><i></i><b>PORTFOLIO</b><small>Design your future.</small></div></div><div class="project-info"><div><span class="card-kicker">WEB DEVELOPMENT</span><h3>Personal Portfolio</h3></div><p>Website personal untuk menampilkan profil, kemampuan, dan karya.</p><div class="tech-list"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><div class="project-links"><a href="#" target="_blank" rel="noopener noreferrer">Live Demo ↗</a><a href="#" target="_blank" rel="noopener noreferrer">Source Code ↗</a></div></div></article>
+          <article class="project-card reveal" data-category="design"><div class="project-thumb thumb-blue"><span>02</span><div class="phone-mock"><i></i><b>Good morning!</b><small>Your day, organized.</small><em>Explore →</em></div></div><div class="project-info"><div><span class="card-kicker">UI/UX DESIGN</span><h3>Mobile App Concept</h3></div><p>Konsep aplikasi mobile dengan fokus pada navigasi dan kemudahan pengguna.</p><div class="tech-list"><span>Figma</span><span>Wireframe</span><span>Prototype</span></div><div class="project-links"><a href="#" target="_blank" rel="noopener noreferrer">View Design ↗</a><a href="#" target="_blank" rel="noopener noreferrer">Case Study ↗</a></div></div></article>
+          <article class="project-card reveal" data-category="java"><div class="project-thumb thumb-pink"><span>03</span><div class="code-mock">&gt; cashier_system<br><strong>Rp 125.000</strong><br><small>Transaction success ✓</small></div></div><div class="project-info"><div><span class="card-kicker">JAVA DEVELOPMENT</span><h3>Mini Cashier System</h3></div><p>Aplikasi kasir sederhana untuk menghitung total belanja dan transaksi.</p><div class="tech-list"><span>Java</span><span>OOP</span><span>Console</span></div><div class="project-links"><a href="#" target="_blank" rel="noopener noreferrer">Live Demo ↗</a><a href="#" target="_blank" rel="noopener noreferrer">Source Code ↗</a></div></div></article>
+          <article class="project-card reveal" data-category="web"><div class="project-thumb thumb-green"><span>04</span><div class="landing-mock"><b>YOUR BRAND.</b><small>Simple. Clear. Modern.</small><i>Discover more ↗</i></div></div><div class="project-info"><div><span class="card-kicker">WEB DEVELOPMENT</span><h3>Landing Page Concept</h3></div><p>Landing page responsif dengan layout modern dan call-to-action yang jelas.</p><div class="tech-list"><span>HTML</span><span>CSS</span><span>Responsive</span></div><div class="project-links"><a href="#" target="_blank" rel="noopener noreferrer">Live Demo ↗</a><a href="#" target="_blank" rel="noopener noreferrer">Source Code ↗</a></div></div></article>
+        </div>
+        <p class="note">Tautan proyek masih berupa placeholder (#). Ganti dengan URL demo dan repository milikmu.</p>
+      </div>
+    </section>
+
+
+    <section class="section section-pad career-section" id="career">
+      <div class="career-stars" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-heading center reveal">
+          <p class="eyebrow" data-i18n="careerEyebrow">07 / INTERNATIONAL CAREER</p>
+          <h2 data-i18n="careerTitle">Dream Beyond <span class="gradient-text">Borders.</span></h2>
+          <p data-i18n="careerSubtitle">A vision to learn, create, and make an impact around the world.</p>
+        </div>
+        <div class="career-intro reveal">
+          <div class="globe-visual" aria-label="International career globe illustration">
+            <div class="globe-orbit orbit-a"></div><div class="globe-orbit orbit-b"></div>
+            <div class="globe-core">🌐</div><span class="globe-pin pin-usa">🇺🇸</span><span class="globe-pin pin-japan">🇯🇵</span><span class="globe-pin pin-korea">🇰🇷</span>
+            <span class="route route-one"></span><span class="route route-two"></span><span class="route route-three"></span>
+          </div>
+          <div class="career-copy">
+            <span class="career-label" data-i18n="careerVisionLabel">MY INTERNATIONAL VISION</span>
+            <p class="career-description" data-i18n="careerDescription">My dream is to build an international career in technology, UI/UX design, and web development. I aspire to work in the United States, Japan, or South Korea, where I can gain international experience, improve my skills, and contribute to innovative digital projects.</p>
+            <p class="career-motivation" data-i18n="careerMotivation">I am motivated to keep learning, embrace new challenges, and grow my skills every day.</p>
+            <div class="career-roles"><span>UI/UX Designer</span><span>Front-End Developer</span><span>Web Developer</span></div>
+          </div>
+        </div>
+        <div class="country-grid">
+          <article class="country-card reveal"><div class="country-flag">🇺🇸</div><span class="country-code">01 / NORTH AMERICA</span><h3>United States</h3><p data-i18n="usaDescription">Explore innovation, technology, and diverse creative opportunities.</p><span class="country-focus" data-i18n="usaFocus">Innovation · Global experience</span></article>
+          <article class="country-card reveal"><div class="country-flag">🇯🇵</div><span class="country-code">02 / EAST ASIA</span><h3>Japan <small>日本</small></h3><p data-i18n="japanDescription">Learn from a culture of craftsmanship, technology, and thoughtful design.</p><span class="country-focus" data-i18n="japanFocus">Technology · Design culture</span></article>
+          <article class="country-card reveal"><div class="country-flag">🇰🇷</div><span class="country-code">03 / EAST ASIA</span><h3>South Korea <small>대한민국</small></h3><p data-i18n="koreaDescription">Be inspired by digital creativity and a fast-growing technology industry.</p><span class="country-focus" data-i18n="koreaFocus">Digital creativity · Growth</span></article>
+        </div>
+        <p class="career-mantra" data-i18n="careerMantra">“Dream Beyond Borders, Build Without Limits.”</p>
+      </div>
+    </section>
+
+    <section class="section section-pad contact-section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy reveal"><p class="eyebrow">06 / GET IN TOUCH</p><h2>Let's make<br>something <span class="gradient-text">great.</span></h2><p>Punya ide, pertanyaan, atau ingin berkolaborasi? Kirim pesan melalui kontak di bawah ini.</p>
+          <div class="contact-list">
+            <a href="mailto:narendrailham10@gmail.com"><span>✉</span><div><small>EMAIL</small><b>narendrailham10@gmail.com</b></div><i>↗</i></a>
+            <a href="https://wa.me/6283137956483" target="_blank" rel="noopener noreferrer"><span>◉</span><div><small>WHATSAPP</small><b>+62 831-3795-6483</b></div><i>↗</i></a>
+          </div>
+          <div class="social-links"><a href="https://www.linkedin.com/in/your-username/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://www.instagram.com/your-username/" target="_blank" rel="noopener noreferrer">Instagram ↗</a></div>
+        </div>
+        <form class="contact-form reveal" id="contactForm">
+          <label for="name">Your Name</label><input id="name" name="name" type="text" placeholder="Masukkan nama kamu" required>
+          <label for="email">Your Email</label><input id="email" name="email" type="email" placeholder="nama@email.com" required>
+          <label for="message">Your Message</label><textarea id="message" name="message" rows="5" placeholder="Ceritakan pesanmu..." required></textarea>
+          <button class="button button-primary" type="submit">Send via Email <span>↗</span></button>
+          <p class="form-note" id="formNote">Form akan membuka aplikasi email setelah dikirim.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><div class="container"><a class="brand" href="#home">N<span>.</span></a><p>Designed & built by Narendra Ilham · <span id="year"></span></p><a href="#top">BACK TO TOP ↑</a></div></footer>
+  <button class="back-top" id="backTop" aria-label="Kembali ke atas">↑</button>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Preview sertifikat"><button id="closeLightbox" aria-label="Tutup">×</button><img id="lightboxImage" src="" alt="Preview sertifikat"></div>
+  <script src="script.js"></script>
+</body>
+</html>
